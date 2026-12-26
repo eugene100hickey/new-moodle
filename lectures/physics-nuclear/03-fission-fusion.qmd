@@ -17,7 +17,7 @@ include-in-header:
       <link rel = "shortcut icon" href = "logo.jpg" />
 css: logo.css
 footer: "Nuclear Physics"
-editor: visual
+editor: source
 ---
 
 ## Summary
@@ -59,159 +59,159 @@ In this section, we'll look at the physical sources of these energies, specific 
 
 ## Nuclear Fission
 
--   During Fission, a heavy isotope splits into two or more fragments, binding energy is released during the process. Nuclear reactors and Atomic bombs make use of this. A typical reaction is $^1n\; +\; ^{235}U \rightarrow \;^{236}U \rightarrow \;^{141}Ba +\; ^{92}Kr +  3 ^1n$
+- During Fission, a heavy isotope splits into two or more fragments, binding energy is released during the process. Nuclear reactors and Atomic bombs make use of this. A typical reaction is $^1n\; +\; ^{235}U \rightarrow \;^{236}U \rightarrow \;^{141}Ba +\; ^{92}Kr +  3 ^1n$
 
--   Approximately 200 MeV of energy is released per fission
+- Approximately 200 MeV of energy is released per fission
 
-    -   B/A for $^{235}U$ = 7.59MeV, for $^{141}Ba$ = 8.8MeV, for $^{92}Kr$ = 7.83MeV
+  - B/A for $^{235}U$ = 7.59MeV, for $^{141}Ba$ = 8.8MeV, for $^{92}Kr$ = 7.83MeV
 
 ## Reason for Nuclear Fission
 
 ::: {style="font-size: 90%;"}
--   Coulomb repulsion is at the heart of nuclear fission
+- Coulomb repulsion is at the heart of nuclear fission
 
-    -   remember, the binding energy per nucleon curve only dips down, giving a maximum around $^{56}Fe$, when we introduce the Coulomb repulsion term
+  - remember, the binding energy per nucleon curve only dips down, giving a maximum around $^{56}Fe$, when we introduce the Coulomb repulsion term
 
-    -   a large nucleus can deform, no longer spherical. The increase in surface energy being offset by a larger distance between protons
+  - a large nucleus can deform, no longer spherical. The increase in surface energy being offset by a larger distance between protons
 
-    -   consider the reaction above. If the $^{141}Ba$ and $^{92}Kr$ nuclei are just touching, their separation will be $1.2 \times \sqrt[3]{141} + 1.2 \times \sqrt[3]{92} = 11.66fm$
+  - consider the reaction above. If the $^{141}Ba$ and $^{92}Kr$ nuclei are just touching, their separation will be $1.2 \times \sqrt[3]{141} + 1.2 \times \sqrt[3]{92} = 11.66fm$
 
-    -   the potential energy will be given by $E = \frac{1}{4\pi\epsilon_0} \frac{q_1q_2}{r} \approx 250MeV$ where the charge on $^{141}Ba$ is $56 \times e$ and on $^{92}Kr$ is $36 \times e$
+  - the potential energy will be given by $E = \frac{1}{4\pi\epsilon_0} \frac{q_1q_2}{r} \approx 250MeV$ where the charge on $^{141}Ba$ is $56 \times e$ and on $^{92}Kr$ is $36 \times e$
 :::
 
 ## Spontaneous Fission
 
--   spontaneous fission is rare, all but the heaviest nuclei (but, all the really heavy nuclei) will decay by $\alpha$ particle emission with much higher probability
+- spontaneous fission is rare, all but the heaviest nuclei (but, all the really heavy nuclei) will decay by $\alpha$ particle emission with much higher probability
 
-    -   anything with A \> 300 will do this straight away
+  - anything with A \> 300 will do this straight away
 
--   examples include $^{238}U$, $^{240}Pu$, $^{252}Cf$
+- examples include $^{238}U$, $^{240}Pu$, $^{252}Cf$
 
--   the heavy nuclei will split into two daughter nuclei
+- the heavy nuclei will split into two daughter nuclei
 
-    -   $^{252}Cf \rightarrow ^{140}Cs + ^{109}Tc + 3 ^1n$
+  - $^{252}Cf \rightarrow ^{140}Cs + ^{109}Tc + 3 ^1n$
 
-    -   one daughter nucleus significantly heavier than the other
+  - one daughter nucleus significantly heavier than the other
 
-    -   also, a batch of neutrons emitted
+  - also, a batch of neutrons emitted
 
 ## Stimulated Fission
 
--   rather than waiting around for spontaneous fission, we can prompt it to happen by bambarding a heavy nucleus with neutrons
+- rather than waiting around for spontaneous fission, we can prompt it to happen by bombarding a heavy nucleus with neutrons
 
-    -   $^{235}U  + ^1n \rightarrow ^{236}U$
+  - $^{235}U  + ^1n \rightarrow ^{236}U$
 
-    -   $^{236}U$ is even-even and more stable than $^{235}U$
+  - $^{236}U$ is even-even and more stable than $^{235}U$
 
-    -   adding this neutron leads to a $^{236}U$ having extra energy
+  - adding this neutron leads to a $^{236}U$ having extra energy
 
-    -   B/A for $^{235}U$ is 7.590907 MeV/nucleon, for $^{236}U$ it's 7.586477 MeV/nucleon
+  - B/A for $^{235}U$ is 7.590907 MeV/nucleon, for $^{236}U$ it's 7.586477 MeV/nucleon
 
-        -   gives 6.54 MeV after absorbing neutron
+    - gives 6.54 MeV after absorbing neutron
 
-        -   enough to quantum tunnel through fission barrier
+    - enough to quantum tunnel through fission barrier
 
 ## 
 
--   case for stimulated emission from $^{238}U$ more complicated
+- case for stimulated emission from $^{238}U$ more complicated
 
-    -   again, looking to do this by absorbing a neutron
+  - again, looking to do this by absorbing a neutron
 
-    -   $^{238}U$ is already even-even, $^{239}U$ is even-odd
+  - $^{238}U$ is already even-even, $^{239}U$ is even-odd
 
-        -   B/A for $^{238}U$ is 7.570120 MeV/nucleon, for $^{239}U$ 7.558557 MeV/nucleon
+    - B/A for $^{238}U$ is 7.570120 MeV/nucleon, for $^{239}U$ 7.558557 MeV/nucleon
 
-        -   only get 4.81 MeV by absorbing neutron
+    - only get 4.81 MeV by absorbing neutron
 
-        -   not close enough to potential barrier to tunnel
+    - not close enough to potential barrier to tunnel
 
-        -   absorbed neutron needs to arrive with \~1MeV extra energy
+    - absorbed neutron needs to arrive with \~1MeV extra energy
 
 ## Absorbing Neutrons
 
--   slow neutrons (called thermal) much more easily absorbed
+- slow neutrons (called thermal) much more easily absorbed
 
-    -   584 barns at room temperature ($\frac{1}{40}eV$)
+  - 584 barns at room temperature ($\frac{1}{40}eV$)
 
-    -   1 barn at 1MeV
+  - 1 barn at 1MeV
 
--   means that fissioning $^{238}U$ (or $^{242}Pu$) is much more difficult than fissioning $^{235}U$ (or $^{239}Pu$).
+- means that fissioning $^{238}U$ (or $^{242}Pu$) is much more difficult than fissioning $^{235}U$ (or $^{239}Pu$).
 
 ## Emitting Neutrons
 
 ::: {style="font-size: 75%;"}
--   this will be crucial
+- this will be crucial
 
-    -   difference between making a power plant or making a bomb
+  - difference between making a power plant or making a bomb
 
--   During fission several neutrons are emitted by each nucleus and these cause further fission
+- During fission several neutrons are emitted by each nucleus and these cause further fission
 
-    -   can cause a chain reaction
+  - can cause a chain reaction
 
-        -   these are called **Prompt** neutrons
+    - these are called **Prompt** neutrons
 
-        -   appear within $10^{-12}s$ of fission
+    - appear within $10^{-12}s$ of fission
 
-    -   reason for neutron emmission is to maintain proton/neutron ratio appropriate for atomic mass
+  - reason for neutron emmission is to maintain proton/neutron ratio appropriate for atomic mass
 
-    -   fission products tend to be $\beta$ emitters
+  - fission products tend to be $\beta$ emitters
 
-        -   a small (\~ 1%) but important number of these will emit neutrons
+    - a small (\~ 1%) but important number of these will emit neutrons
 
-        -   these are called **Delayed** neutrons
+    - these are called **Delayed** neutrons
 
-        -   couldn't regulate a power plant without them
+    - couldn't regulate a power plant without them
 :::
 
 ## 
 
--   number of neutrons (*k*) that propagate reaction is crucial
-    -   if k \< 1 then reaction dies out
-    -   if k \> 1 then explosion
-    -   if k $\approx$ 1 then controlled power plant
+- number of neutrons (*k*) that propagate reaction is crucial
+  - if k \< 1 then reaction dies out
+  - if k \> 1 then explosion
+  - if k $\approx$ 1 then controlled power plant
 
 ## Controlled Fission Power
 
 ::: {style="font-size: 80%;"}
--   natural uranium is 99.28% $^{238}U$, only 0.72% $^{235}U$
+- natural uranium is 99.28% $^{238}U$, only 0.72% $^{235}U$
 
--   usually need to enrich it to \~3% $^{235}U$
+- usually need to enrich it to \~3% $^{235}U$
 
--   for $^{235}U$ typically get 2.5 neutrons per fission
+- for $^{235}U$ typically get 2.5 neutrons per fission
 
-    -   but these are *hot* neutrons, not easily absorbed
+  - but these are *hot* neutrons, not easily absorbed
 
-        -   need to slow them down
+    - need to slow them down
 
-        -   slow down by collisions with light nuclei
+    - slow down by collisions with light nuclei
 
-        -   ***moderator***, usually water (contains $^1H^+$) or heavy water (with deuterium) or graphite carbon
+    - ***moderator***, usually water (contains $^1H^+$) or heavy water (with deuterium) or graphite carbon
 
--   control rods made from **Cadmium** can be used to absorb neutrons, keep k close to 1
+- control rods made from **Cadmium** can be used to absorb neutrons, keep k close to 1
 
--   surface to volume ratio important
+- surface to volume ratio important
 
-    -   critical mass (about 50kg for $^{235}U$)
+  - critical mass (about 50kg for $^{235}U$)
 :::
 
 ## Significant Fission Products
 
 ::: {style="font-size: 85%;"}
--   fission produces two daughter nuclei, one heavy (A \~ 140) and one lighter (A \~ 95)
+- fission produces two daughter nuclei, one heavy (A \~ 140) and one lighter (A \~ 95)
 
--   the two daughter products after fission will be neutron rich
+- the two daughter products after fission will be neutron rich
 
-    -   tend to decay by $\beta$ emission
+  - tend to decay by $\beta$ emission
 
--   let's look at these in four issues:
+- let's look at these in four issues:
 
-    1.  lots, maybe 10%, of the total fission energy comes from these subsequent decays
+  1.  lots, maybe 10%, of the total fission energy comes from these subsequent decays
 
-    2.  the longer lived ($t_{\frac{1}{2}} \approx \; years$) fragments are hazardous waste
+  2.  the longer lived ($t_{\frac{1}{2}} \approx \; years$) fragments are hazardous waste
 
-    3.  can interfere detrimentally with fission process. $^{135}Xe$ is the poster-child here.
+  3.  can interfere detrimentally with fission process. $^{135}Xe$ is the poster-child here.
 
-    4.  some of them can be useful
+  4.  some of them can be useful
 :::
 
 ## 
@@ -219,135 +219,135 @@ In this section, we'll look at the physical sources of these energies, specific 
 ### 1/ $\beta$ after heat energy
 
 ::: {style="font-size: 70%;"}
--   remember, about 200MeV per fission
+- remember, about 200MeV per fission
 
--   this is followed by about 20MeV from $\beta$ decays of fragments
+- this is followed by about 20MeV from $\beta$ decays of fragments
 
--   problem is that this mostly happens slowly, over hours or days
+- problem is that this mostly happens slowly, over hours or days
 
--   when nuclear power plant is shut down (control rods fully inserted) and fission stopped, large amounts of energy is still being produced
+- when nuclear power plant is shut down (control rods fully inserted) and fission stopped, large amounts of energy is still being produced
 
--   this is what happened in Fukishima in Japan in March 2011
+- this is what happened in Fukishima in Japan in March 2011
 
-    -   large earthquake and so plant was immediately shut down
+  - large earthquake and so plant was immediately shut down
 
-    -   but then tsunami knocked out all the cooling generators
+  - but then tsunami knocked out all the cooling generators
 
-    -   after heat evaporated:
+  - after heat evaporated:
 
-        -   all the cooling water
+    - all the cooling water
 
-        -   melted the uranium cores
+    - melted the uranium cores
 
-        -   produced $H_2$ gas
+    - produced $H_2$ gas
 
-        -   and all four reactor buildings exploded
+    - and all four reactor buildings exploded
 :::
 
 ## 
 
 ### 2/ Hazardous Waste
 
--   most of the fission products have short (\~seconds) half lives
+- most of the fission products have short (\~seconds) half lives
 
--   but some not
+- but some not
 
-    -   $^{90}Sr$ with a half life of 28 years
+  - $^{90}Sr$ with a half life of 28 years
 
-    -   $^{137}Cs$ also 28 years
+  - $^{137}Cs$ also 28 years
 
-    -   $^{99}Tc$ with a half life of 210 thousand years
+  - $^{99}Tc$ with a half life of 210 thousand years
 
-    -   $^{129}I$ with a half life of 16 million years
+  - $^{129}I$ with a half life of 16 million years
 
--   the strontium particularly worrisome as it is chemically similar to calcium
+- the strontium particularly worrisome as it is chemically similar to calcium
 
 ## 
 
 ### 3/ Reactor Poisons
 
 ::: {style="font-size: 85%;"}
--   \~6.4% of $^{235}U$ fissions produce $^{135}I$
+- \~6.4% of $^{235}U$ fissions produce $^{135}I$
 
--   $^{135}I$ decays over 6.7 hours into $^{135}Xe$
+- $^{135}I$ decays over 6.7 hours into $^{135}Xe$
 
--   $^{135}Xe$ has a freakishly large neutron absorbtion cross section and a half life of 9.1 hours
+- $^{135}Xe$ has a freakishly large neutron absorbtion cross section and a half life of 9.1 hours
 
--   means reactor can't be restarted for several hours after a shut-down
+- means reactor can't be restarted for several hours after a shut-down
 
--   $^{135}Xe$ will get burnt off during normal reactor operation
+- $^{135}Xe$ will get burnt off during normal reactor operation
 
-    -   but if reactor is idling at low power, $^{135}Xe$ will build up
+  - but if reactor is idling at low power, $^{135}Xe$ will build up
 
-    -   curtails reactor control
+  - curtails reactor control
 
-    -   lead to Chernobyl tragedy
+  - lead to Chernobyl tragedy
 :::
 
 ## 
 
 ### 4/ Useful Fission Products
 
--   most notable are $^{131}I$ (8 days)and $^{132}I$ (2.3 hours)
+- most notable are $^{131}I$ (8 days)and $^{132}I$ (2.3 hours)
 
-    -   iodine radiation used in the diagnosis and treatment of thyroid disorders
+  - iodine radiation used in the diagnosis and treatment of thyroid disorders
 
--   $^{90}Sr$ (28.91 years) can be used as an energy source
+- $^{90}Sr$ (28.91 years) can be used as an energy source
 
-    -   $^{90}Sr$ emits $\beta^-$ becoming $^{90}Y$ (64 hours) then becoming $^{90}Zr$ which is stable
+  - $^{90}Sr$ emits $\beta^-$ becoming $^{90}Y$ (64 hours) then becoming $^{90}Zr$ which is stable
 
-    -   very few $\gamma$ rays emitted so not hard to shield all radiation
+  - very few $\gamma$ rays emitted so not hard to shield all radiation
 
 ## Fission Reactors
 
--   natural Uranium is about 1% $^{235}U$ (mostly $^{238}U$)
+- natural Uranium is about 1% $^{235}U$ (mostly $^{238}U$)
 
--   reactor grade is about 20% $^{235}U$
+- reactor grade is about 20% $^{235}U$
 
--   weapons grade is about 85% $^{235}U$
+- weapons grade is about 85% $^{235}U$
 
--   $^{239}Pu$ also fissionable
+- $^{239}Pu$ also fissionable
 
 ## 
 
 ### 4<sup>th</sup> Generation Reactors - SMR
 
--   small and modular can be transported by road
+- small and modular can be transported by road
 
--   higher temperatures so more efficient
+- higher temperatures so more efficient
 
--   liquid salt coolant (Natrium type) can act as energy reservoir
+- liquid salt coolant (Natrium type) can act as energy reservoir
 
--   continuous fuel feed so no need to shut down to service
+- continuous fuel feed so no need to shut down to service
 
--   $^{238}U$ act as neutron absorber to control reaction rates
+- $^{238}U$ act as neutron absorber to control reaction rates
 
--   build on sites of old coal plants
+- build on sites of old coal plants
 
--   cost about €3B, take \~ 10 years
+- cost about €3B, take \~ 10 years
 
--   typically 80-300MW per reactor
+- typically 80-300MW per reactor
 
 ## Fission Bombs
 
 ::: {style="font-size: 80%;"}
--   in contrast to nuclear reactors, in a bomb an uncontrolled fission chain reaction is needed
+- in contrast to nuclear reactors, in a bomb an uncontrolled fission chain reaction is needed
 
--   want as many neutrons as possible, and has to happen fast
+- want as many neutrons as possible, and has to happen fast
 
-    -   only *prompt* neutrons important here
+  - only *prompt* neutrons important here
 
--   need to reduce neutron losses from the surface
+- need to reduce neutron losses from the surface
 
-    -   pellet of $^{235}U$ needs to be big enough to reduce surface / volume ratio
+  - pellet of $^{235}U$ needs to be big enough to reduce surface / volume ratio
 
-    -   typically 10kg minimum
+  - typically 10kg minimum
 
--   need high purity $^{235}U$ or $^{239}Pu$
+- need high purity $^{235}U$ or $^{239}Pu$
 
--   need to ensure the nuclei get a chance to fission before bomb blows itself apart
+- need to ensure the nuclei get a chance to fission before bomb blows itself apart
 
-    -   mean free path of fast neutrons in $^{235}U$ is about 10cm
+  - mean free path of fast neutrons in $^{235}U$ is about 10cm
 :::
 
 ## 
@@ -355,141 +355,141 @@ In this section, we'll look at the physical sources of these energies, specific 
 ### Fission bomb types
 
 ::: {style="font-size: 80%;"}
--   two solutions to that last problem:
+- two solutions to that last problem:
 
-    -   gun type - $^{235}U$ (*Little Boy* dropped on Hiroshima)
+  - gun type - $^{235}U$ (*Little Boy* dropped on Hiroshima)
 
-    -   implosion type - $^{239}Pu$ (*Fat Man* dropped on Nagasaki and *Trinity* test in Nevada)
+  - implosion type - $^{239}Pu$ (*Fat Man* dropped on Nagasaki and *Trinity* test in Nevada)
 
--   in the cases above, only a few percent of the fissile material actually fissioned
+- in the cases above, only a few percent of the fissile material actually fissioned
 
-    -   yield from explosion give by :
+  - yield from explosion give by :
 
-    $(number \; of \; fission \; events) \; = \; (mass \; of \; ^{235}U) \; \div \; 235.0439 \; \times 1.6605 \times 10^{-27} \; \times \; efficiency$
+  $(number \; of \; fission \; events) \; = \; (mass \; of \; ^{235}U) \; \div \; 235.0439 \; \times 1.6605 \times 10^{-27} \; \times \; efficiency$
 
-    $(yield \; in\; joules) \; = \; (number \; of \; fission \; events) \; \times \; (200MeV) \; \times \; e$ Joules
+  $(yield \; in\; joules) \; = \; (number \; of \; fission \; events) \; \times \; (200MeV) \; \times \; e$ Joules
 
-    $(Yield \; in \; kilotons \; TNT) \; = \; (yield \; in\; joules) \; \div \; 4.184 \times 10^{12}$ kilotons
+  $(Yield \; in \; kilotons \; TNT) \; = \; (yield \; in\; joules) \; \div \; 4.184 \times 10^{12}$ kilotons
 :::
 
 ## 
 
 ### Effect of Nuclear Bomb
 
--   blast radius in km about cubed root of enegy in kilotons TNT
+- blast radius in km about cubed root of enegy in kilotons TNT
 
-    -   at this radius get pressure wave of 1/4 bar
+  - at this radius get pressure wave of 1/4 bar
 
-    -   debris at 200 km/hr
+  - debris at 200 km/hr
 
-    -   3rd degree burns on exposed tissue
+  - 3rd degree burns on exposed tissue
 
-    -   several Sv
+  - several Sv
 
--   ground burst explosions can sweep up debris combining them with fission products and carry lethal doses of radiation for many tens of km
+- ground burst explosions can sweep up debris combining them with fission products and carry lethal doses of radiation for many tens of km
 
--   air bursts can spread fission products over even larger areas
+- air bursts can spread fission products over even larger areas
 
 ## Nuclear Fusion
 
 ::: {style="font-size: 80%;"}
--   now let's look at the left hand side of the Binding Energy per Nucleon curve
+- now let's look at the left hand side of the Binding Energy per Nucleon curve
 
--   can climb towards the peak of the curve by combing light nuclei to the left of $^{56}Fe$
+- can climb towards the peak of the curve by combing light nuclei to the left of $^{56}Fe$
 
--   this is ***nuclear fusion***
+- this is ***nuclear fusion***
 
--   energy gain is $\times$ 10 higher (curve is steeper)
+- energy gain is $\times$ 10 higher (curve is steeper)
 
--   *but* have to overcome Coulomb barrrier before get close enough to combine
+- *but* have to overcome Coulomb barrrier before get close enough to combine
 
--   fusion is the energy source fueling stars, also thermonuclear weapons with destruction $\times$ 1000 of fission weapons (megatons TNT versus kilotons)
+- fusion is the energy source fueling stars, also thermonuclear weapons with destruction $\times$ 1000 of fission weapons (megatons TNT versus kilotons)
 
--   elusive prospect of fusion nuclear power stations
+- elusive prospect of fusion nuclear power stations
 
-    -   limitless fuel
+  - limitless fuel
 
-    -   only short lived radiation by-products
+  - only short lived radiation by-products
 :::
 
 ## Basic Fusion
 
 ::: {style="font-size: 85%;"}
--   first step
+- first step
 
-    -   $^1H \; + ^1H \; \rightarrow \; ^2H \; + \; e^+ \; + \; \nu \:  \textbf{(Q = 1.44 MeV)}$
+  - $^1H \; + ^1H \; \rightarrow \; ^2H \; + \; e^+ \; + \; \nu \:  \textbf{(Q = 1.44 MeV)}$
 
-    -   note $^2He$ doesn't exist
+  - note $^2He$ doesn't exist
 
--   second steps (the deuterium-deuterium or D-D reactions)
+- second steps (the deuterium-deuterium or D-D reactions)
 
-    -   $^2H \; + ^2H \; \rightarrow \; ^4He \; + \gamma \: \textbf{(Q = 23.8 MeV)}$
+  - $^2H \; + ^2H \; \rightarrow \; ^4He \; + \gamma \: \textbf{(Q = 23.8 MeV)}$
 
-    -   $^2H \; + ^2H \; \rightarrow \; ^3He \; + \; n \: \textbf{(Q = 3.3 MeV)}$
+  - $^2H \; + ^2H \; \rightarrow \; ^3He \; + \; n \: \textbf{(Q = 3.3 MeV)}$
 
-    -   $^2H \; + ^2H \; \rightarrow \; ^3H \; + p \: \textbf{(Q = 4.0 MeV)}$
+  - $^2H \; + ^2H \; \rightarrow \; ^3H \; + p \: \textbf{(Q = 4.0 MeV)}$
 
--   the first of these is unlikely as the 23.8 MeV is so large is destroys the $^4He$ nucleus. Also, $^4He$ has no excited states to absorb some of this energy.
+- the first of these is unlikely as the 23.8 MeV is so large is destroys the $^4He$ nucleus. Also, $^4He$ has no excited states to absorb some of this energy.
 :::
 
 ## 
 
 ::: {style="font-size: 85%;"}
--   or the deuterium-tritium (D-T) reaction
+- or the deuterium-tritium (D-T) reaction
 
-    -   $^2H \; + ^3H \; \rightarrow \; ^4He \; + n \: \textbf{(Q = 17.6 MeV)}$
+  - $^2H \; + ^3H \; \rightarrow \; ^4He \; + n \: \textbf{(Q = 17.6 MeV)}$
 
--   assuming the initial nuclei here have low kinetic energy, the 17.6 MeV is shared according to energy and momentum conservation giving 14.4 MeV neutrons
+- assuming the initial nuclei here have low kinetic energy, the 17.6 MeV is shared according to energy and momentum conservation giving 14.4 MeV neutrons
 
-    -   nice source of high energy neutrons
+  - nice source of high energy neutrons
 
-    -   this mechanism is the one usually tried for fusion power plants
+  - this mechanism is the one usually tried for fusion power plants
 
-    -   but tricky to extract the energy from these high energy neutrons
+  - but tricky to extract the energy from these high energy neutrons
 :::
 
 ## Fusion in Stars
 
 ::: {style="font-size: 75%;"}
--   want to make $^4He$ from $4 \; \times \; ^1H$
+- want to make $^4He$ from $4 \; \times \; ^1H$
 
--   first step, as above is:
+- first step, as above is:
 
-    -   $^1H \; + ^1H \; \rightarrow \; ^2H \; + \; e^+ \; + \; \nu \:  \textbf{(Q = 1.44 MeV)}$
+  - $^1H \; + ^1H \; \rightarrow \; ^2H \; + \; e^+ \; + \; \nu \:  \textbf{(Q = 1.44 MeV)}$
 
--   this step is the ***bottleneck*** in the solar fusion chain
+- this step is the ***bottleneck*** in the solar fusion chain
 
-    -   the $\nu$ in the reaction means it must feature a *weak* interaction, low probability
+  - the $\nu$ in the reaction means it must feature a *weak* interaction, low probability
 
-    -   in the core of the Sun, the temperature is about 15 million Kelvin and this gives a reaction rate of $5 \times 10^{-18} s^{-1}$ per proton (hotter would be faster).
+  - in the core of the Sun, the temperature is about 15 million Kelvin and this gives a reaction rate of $5 \times 10^{-18} s^{-1}$ per proton (hotter would be faster).
 
-    -   but the Sun's core has lots of protons (maybe $10^{56}$)
+  - but the Sun's core has lots of protons (maybe $10^{56}$)
 
-    -   get $10^{38}$ reactions per second
+  - get $10^{38}$ reactions per second
 
-    -   once deuterium formed it immediately cooks to $^3He$
+  - once deuterium formed it immediately cooks to $^3He$
 
-        -   $^2H \; + \; ^1H \; \rightarrow \; ^3He \; + \; \gamma \: \textbf{(Q = 5.49 MeV)}$
+    - $^2H \; + \; ^1H \; \rightarrow \; ^3He \; + \; \gamma \: \textbf{(Q = 5.49 MeV)}$
 :::
 
 ## 
 
 ::: {style="font-size: 90%;"}
--   we now have a mix of lots of protons ($^1H$), a tiny amount of $^2H$, and some $^3He$.
+- we now have a mix of lots of protons ($^1H$), a tiny amount of $^2H$, and some $^3He$.
 
-    -   $^3He \; + \; ^1H \; \rightarrow \; ^4Li$ won't work as $^4Li$ unstable
+  - $^3He \; + \; ^1H \; \rightarrow \; ^4Li$ won't work as $^4Li$ unstable
 
-    -   so little $^2H$ around that's unlikely to be encountered by a $^3He$
+  - so little $^2H$ around that's unlikely to be encountered by a $^3He$
 
-    -   instead get $^3He \; + \; ^3He \; \rightarrow \; ^4He \; + \; 2^1H \: \textbf{(Q = 12.86 MeV)}$
+  - instead get $^3He \; + \; ^3He \; \rightarrow \; ^4He \; + \; 2^1H \: \textbf{(Q = 12.86 MeV)}$
 
--   overall process is $4 \times ^1H \; \rightarrow \; ^4He \; + \; 2e^+ \; + 2\nu  \: \textbf{(Q = 26.7 MeV)}$
+- overall process is $4 \times ^1H \; \rightarrow \; ^4He \; + \; 2e^+ \; + 2\nu  \: \textbf{(Q = 26.7 MeV)}$
 
--   some of the 26.7 MeV lost to the neutrinos
+- some of the 26.7 MeV lost to the neutrinos
 
--   we can account for solar luminosity of $3.827 \times 10^{26}W$
+- we can account for solar luminosity of $3.827 \times 10^{26}W$
 
--   proton-proton cycle is engine in *Main Sequence* stars
+- proton-proton cycle is engine in *Main Sequence* stars
 :::
 
 ## Proton-Proton Cycle
@@ -498,55 +498,55 @@ In this section, we'll look at the physical sources of these energies, specific 
 
 ## Stellar Nucleosynthesis - post Main Sequence
 
--   once $^1H$ depleted, core contracts and heats up
+- once $^1H$ depleted, core contracts and heats up
 
--   at \~ $10^8$ K (ten times hotter than our Sun) the $^4He$ - $^4He$ Coulomb barrier can be overcome
+- at \~ $10^8$ K (ten times hotter than our Sun) the $^4He$ - $^4He$ Coulomb barrier can be overcome
 
-    -   $^4He \; + \; ^4He \; \rightarrow \; ^8Be$
+  - $^4He \; + \; ^4He \; \rightarrow \; ^8Be$
 
-    -   but $^8Be$ is unstable and disintegrates again in about $10^{-16}s$
+  - but $^8Be$ is unstable and disintegrates again in about $10^{-16}s$
 
 ## 
 
 ### Making $^{12}C$
 
--   lots of $^{12}C$ in the universe
+- lots of $^{12}C$ in the universe
 
--   need to be made from the $^8Be$ above
+- need to be made from the $^8Be$ above
 
--   luckily there is a resonance with an excited state of the $^{12}C$ nucleus
+- luckily there is a resonance with an excited state of the $^{12}C$ nucleus
 
--   so $^{8}Be \; + \; ^4He \; \rightarrow \; ^{12}C   \: \textbf{(Q = 7.45 MeV)}$
+- so $^{8}Be \; + \; ^4He \; \rightarrow \; ^{12}C   \: \textbf{(Q = 7.45 MeV)}$
 
 ## 
 
--   once $^{12}C$ made, lots of subsequent reactions become possible
+- once $^{12}C$ made, lots of subsequent reactions become possible
 
-    -   $^{12}C \; + \; ^4He \; \rightarrow \; ^{16}C   \: \textbf{(Q = 3.57 MeV)}$
+  - $^{12}C \; + \; ^4He \; \rightarrow \; ^{16}C   \: \textbf{(Q = 3.57 MeV)}$
 
-    -   $^{16}O \; + \; ^4He \; \rightarrow \; ^{20}Ne   \: \textbf{(Q = 4.47 MeV)}$
+  - $^{16}O \; + \; ^4He \; \rightarrow \; ^{20}Ne   \: \textbf{(Q = 4.47 MeV)}$
 
-    -   $^{20}Ne \; + \; ^4He \; \rightarrow \; ^{24}Mg   \: \textbf{(Q = 5.36 MeV)}$
+  - $^{20}Ne \; + \; ^4He \; \rightarrow \; ^{24}Mg   \: \textbf{(Q = 5.36 MeV)}$
 
-    -   $^{12}C \; + \; ^{12}C \; \rightarrow \; ^{20}Ne \; + \; ^4He$
+  - $^{12}C \; + \; ^{12}C \; \rightarrow \; ^{20}Ne \; + \; ^4He$
 
-    -   $^{16}O \; + \; ^{16}O \; \rightarrow \; ^{28}Si \; + \; ^4He$
+  - $^{16}O \; + \; ^{16}O \; \rightarrow \; ^{28}Si \; + \; ^4He$
 
--   at even higher temperatures get silicon burning to make elements up to $^{56}Ni$, $^{56}Co$, $^{56}Fe$
+- at even higher temperatures get silicon burning to make elements up to $^{56}Ni$, $^{56}Co$, $^{56}Fe$
 
 ## 
 
 ### Making Elements Beyond $^{56}Fe$
 
--   mechanism here is neutron capture
+- mechanism here is neutron capture
 
-    -   $^{56}Fe \; \rightarrow \; ^{57}Fe \; \rightarrow \; ^{58}Fe \; \rightarrow \; ^{59}Fe....$
+  - $^{56}Fe \; \rightarrow \; ^{57}Fe \; \rightarrow \; ^{58}Fe \; \rightarrow \; ^{59}Fe....$
 
-    -   this will proceed as long as the neutron rich nucleus survives
+  - this will proceed as long as the neutron rich nucleus survives
 
-        -   if neutron flux very large then neutron capture faster than $\beta$ decay and keep adding neutrons (***r process***)
+    - if neutron flux very large then neutron capture faster than $\beta$ decay and keep adding neutrons (***r process***)
 
-        -   if neutron flux less, then $\beta$ decays will happen moving element across periodic table (***s process***)
+    - if neutron flux less, then $\beta$ decays will happen moving element across periodic table (***s process***)
 
 ## 
 
@@ -554,40 +554,40 @@ In this section, we'll look at the physical sources of these energies, specific 
 
 ## Fusion Reactors
 
--   use $^{3}T$ or $^{2}D$ (tritium or deuterium)
+- use $^{3}T$ or $^{2}D$ (tritium or deuterium)
 
-    -   $^{2}D$ naturally occuring (1 in 6,500 water molecules)
+  - $^{2}D$ naturally occuring (1 in 6,500 water molecules)
 
-    -   $^{3}T$ is not, 12 year half-life
+  - $^{3}T$ is not, 12 year half-life
 
--   need temperatures of about 150 million $^{\circ} C$
+- need temperatures of about 150 million $^{\circ} C$
 
-    -   laser induced fusion (pulse of 2 MJ)
+  - laser induced fusion (pulse of 2 MJ)
 
-    -   magnetic confinement (20T) in a **Tokamak** (doughnut shape)
+  - magnetic confinement (20T) in a **Tokamak** (doughnut shape)
 
--   Large science effort, current leaders are Lawrence Livermore in California (laser) and ITER in Cadarache in France (tokomak)
+- Large science effort, current leaders are Lawrence Livermore in California (laser) and ITER in Cadarache in France (tokomak)
 
 ## Fusion Bombs (Thermonuclear)
 
 ::: {style="font-size: 90%;"}
--   Need to create enormous temperatures to induce fusion
+- Need to create enormous temperatures to induce fusion
 
-    -   use fission bomb as detonator
+  - use fission bomb as detonator
 
--   fusion material itself starts as is solid lithium deuteride ($^6LiD$)
+- fusion material itself starts as is solid lithium deuteride ($^6LiD$)
 
-    -   $^{6}Li \; + \; n \; \rightarrow \; ^{3}H \; + \; ^4He    \: \textbf{(Q = 4.78  MeV)}$
+  - $^{6}Li \; + \; n \; \rightarrow \; ^{3}H \; + \; ^4He    \: \textbf{(Q = 4.78  MeV)}$
 
-    -   the 4.78 MeV is shared between the tritium and the $^4He$
+  - the 4.78 MeV is shared between the tritium and the $^4He$
 
-    -   the tritium has enough energy to penetrate the Coulomb barrier and fuse with the deuterium
+  - the tritium has enough energy to penetrate the Coulomb barrier and fuse with the deuterium
 
-    -   mostly, bomb surrounded by blanket of $^{238}U$, (hot) neutrons from the fusion process cause the $^{238}U$ to fission
+  - mostly, bomb surrounded by blanket of $^{238}U$, (hot) neutrons from the fusion process cause the $^{238}U$ to fission
 
-    -   about half the energy comes from this final fission process
+  - about half the energy comes from this final fission process
 
-    -   weapons without the $^{238}U$ blanket will generate lots of neutrons but not so much radioactive isotopes
+  - weapons without the $^{238}U$ blanket will generate lots of neutrons but not so much radioactive isotopes
 :::
 
 ## Equations
@@ -600,18 +600,18 @@ $(Yield \; in \; kilotons \; TNT) \; = \; (yield \; in\; joules) \; \div \; 4.18
 
 ## References {.smaller}
 
--   [Young & Freedman - chapter 43.2 (Nuclear Structure & Binding)](https://ebookcentral.proquest.com/lib/tudublin/reader.action?docID=5853694&ppg=1482){target="_blank"}
+- [Young & Freedman - chapter 43.2 (Nuclear Structure & Binding)](https://ebookcentral.proquest.com/lib/tudublin/reader.action?docID=5853694&ppg=1482){target="_blank"}
 
--   [Young & Freedman - chapter 43.6-8 (Reactions, Fission, & Fusion)](https://ebookcentral.proquest.com/lib/tudublin/reader.action?docID=5853694&ppg=1496){target="_blank"}
+- [Young & Freedman - chapter 43.6-8 (Reactions, Fission, & Fusion)](https://ebookcentral.proquest.com/lib/tudublin/reader.action?docID=5853694&ppg=1496){target="_blank"}
 
--   [Serway & Jewett - chapter 43.2 (Binding Energy)](https://research-ebsco-com.tudublin.idm.oclc.org/c/sr37fs/ebook-viewer/pdf/lh37eixz3f/page/pp_1182){target="_blank"}
+- [Serway & Jewett - chapter 43.2 (Binding Energy)](https://research-ebsco-com.tudublin.idm.oclc.org/c/sr37fs/ebook-viewer/pdf/lh37eixz3f/page/pp_1182){target="_blank"}
 
--   [Serway & Jewett - chapter 43.3 (Nuclear Models)](https://research-ebsco-com.tudublin.idm.oclc.org/c/sr37fs/ebook-viewer/pdf/lh37eixz3f/page/pp_1184?location=https%25253A%25252F%25252Fresearch-ebsco-com.tudublin.idm.oclc.org%25252Fc%25252Fsr37fs%25252Fsearch%25252Fdetails%25252Flh37eixz3f%25253Frequest-context%25253Dplink%252526db%25253Dnlebk%252526db%25253Dnlabk){target="_blank"}
+- [Serway & Jewett - chapter 43.3 (Nuclear Models)](https://research-ebsco-com.tudublin.idm.oclc.org/c/sr37fs/ebook-viewer/pdf/lh37eixz3f/page/pp_1184?location=https%25253A%25252F%25252Fresearch-ebsco-com.tudublin.idm.oclc.org%25252Fc%25252Fsr37fs%25252Fsearch%25252Fdetails%25252Flh37eixz3f%25253Frequest-context%25253Dplink%252526db%25253Dnlebk%252526db%25253Dnlabk){target="_blank"}
 
--   [Serway & Jewett - chapter 43.7-10 (Reaction, Fission, & Fusion)](https://research-ebsco-com.tudublin.idm.oclc.org/c/sr37fs/ebook-viewer/pdf/lh37eixz3f/page/pp_1200){target="_blank"}
+- [Serway & Jewett - chapter 43.7-10 (Reaction, Fission, & Fusion)](https://research-ebsco-com.tudublin.idm.oclc.org/c/sr37fs/ebook-viewer/pdf/lh37eixz3f/page/pp_1200){target="_blank"}
 
--   [4th Generation Fission Reactors](https://www.youtube.com/watch?v=_mJ3S-VQuHY){target="_blank"}
+- [4th Generation Fission Reactors](https://www.youtube.com/watch?v=_mJ3S-VQuHY){target="_blank"}
 
--   [Nuclear Power from *Coursera*](https://www.coursera.org/learn/particle-physics/home/module/2){target="_blank"}
+- [Nuclear Power from *Coursera*](https://www.coursera.org/learn/particle-physics/home/module/2){target="_blank"}
 
--   [nucleides](https://www.nndc.bnl.gov/nudat3/){target="_blank"}
+- [nucleides](https://www.nndc.bnl.gov/nudat3/){target="_blank"}
