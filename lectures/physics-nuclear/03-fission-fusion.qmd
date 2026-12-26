@@ -27,7 +27,7 @@ editor: source
 ::: {style="font-size: 90%;"}
 The strength of the nuclear force leads to enormous energies. These can be released when there is a change in nuclear profile. In the last section, we saw $\alpha$, $\beta$, and $\gamma$ radiations with energies of the order of 1MeV. Energies of around 200MeV can be released when a heavy nucleus splits (**fission**), and ten times more when light nuclei combine (**fusion**).
 
-In this section, we'll look at the physical sources of these energies, specific examples of nucleear reactions involving them, and the uses they have been put to.
+In this section, we'll look at the physical sources of these energies, specific examples of nuclear reactions involving them, and the uses they have been put to.
 :::
 
 ## Contents
@@ -218,7 +218,7 @@ In this section, we'll look at the physical sources of these energies, specific 
 
 ### 1/ $\beta$ after heat energy
 
-::: {style="font-size: 70%;"}
+::: {style="font-size: 90%;"}
 - remember, about 200MeV per fission
 
 - this is followed by about 20MeV from $\beta$ decays of fragments
@@ -226,6 +226,10 @@ In this section, we'll look at the physical sources of these energies, specific 
 - problem is that this mostly happens slowly, over hours or days
 
 - when nuclear power plant is shut down (control rods fully inserted) and fission stopped, large amounts of energy is still being produced
+
+:::
+
+##
 
 - this is what happened in Fukishima in Japan in March 2011
 
@@ -242,7 +246,6 @@ In this section, we'll look at the physical sources of these energies, specific 
     - produced $H_2$ gas
 
     - and all four reactor buildings exploded
-:::
 
 ## 
 
@@ -281,7 +284,7 @@ In this section, we'll look at the physical sources of these energies, specific 
 
   - curtails reactor control
 
-  - lead to Chernobyl tragedy
+  - led to Chernobyl tragedy
 :::
 
 ## 
